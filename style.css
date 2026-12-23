@@ -17,10 +17,13 @@ h3{font-size:20px;margin:0 0 6px}
 .tag{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:3px 8px;margin:0 6px 6px 0}
 .meta{color:var(--mut);font-size:14px}
 nav.top{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:15px}
-article.prose{max-width:700px;margin:40px auto}
+article.prose{max-width:700px;margin:40px 0}
 article.prose p{margin:0 0 1.05em}
 article.prose p.first::first-letter{font-size:58px;float:left;line-height:.86;padding:6px 10px 0 0;color:var(--gold)}
 footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 60px;color:var(--mut);font-size:14px}
 .back{font-size:15px;color:var(--mut)}
 hr{border:0;border-top:1px solid var(--line);margin:34px 0}
 @media(max-width:600px){h1{font-size:32px}body{font-size:16px}}
+
+.tags{min-height:56px;display:flex;flex-wrap:wrap;align-content:flex-start}
+.card h3{min-height:52px}
